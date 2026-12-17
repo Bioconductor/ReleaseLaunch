@@ -101,7 +101,7 @@ get_user_github_repos <-
 {
     pkgs <- names(packages)
     hasRELEASE <- structure(
-        vector("logical", length = length(packages)), .Names = pkgs
+        vector("logical", length = length(packages)), names = pkgs
     )
     message(
         "Checking for existing branch '", release, "' in ", length(pkgs), " repos..."

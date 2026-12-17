@@ -96,7 +96,7 @@ getPackagesNEWS <- function(
     idx <- package_version(curr[newpkgs], strict=FALSE) >= "0.99.0"
     newpkgs <- newpkgs[idx]
     vers <- c(sub("\\.[[:digit:]]?$", ".0", prev),
-              structure(rep("0.0", length(newpkgs)), .Names = newpkgs))
+              structure(rep("0.0", length(newpkgs)), names = newpkgs))
     if (is.null(srcdir))
         srcdir <- scpNEWS(version = currRepos, repo = repo)
 
